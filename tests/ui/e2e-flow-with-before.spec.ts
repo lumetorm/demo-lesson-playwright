@@ -21,7 +21,7 @@ test('error message displayed when incorrect credentials used', async ({}) => {
 })
 
 test('login with correct credentials and verify order creation page', async ({ page }) => {
-  const orderCreationPage= await loginPage.signIn(USERNAME, PASSWORD)
+  const orderCreationPage = await loginPage.signIn(USERNAME, PASSWORD)
   await expect(orderCreationPage.statusButton).toBeVisible()
   await expect(orderCreationPage.usernameInput).toBeVisible()
   await expect(orderCreationPage.phoneInput).toBeVisible()
